@@ -12,6 +12,5 @@
 <br>
 <hr>
 <br>
-歡迎使用我哋嘅 Vultr 邀請連結 [https://www.vultr.com/?ref=6898929](https://www.vultr.com/?ref=6898929)
-
+歡迎使用我哋嘅 Vultr 邀請連結 https://www.vultr.com/?ref=6898929
 
