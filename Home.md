@@ -1,1 +1,1 @@
-Welcome to the Jyutping Keyboard wiki!
+https://github.com/yuetyam/jyutping/wiki/Donate
